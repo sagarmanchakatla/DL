@@ -1,3 +1,5 @@
+# FNN using discreate perceptron algorithm
+
 import numpy as np
 
 def step(z):
@@ -22,4 +24,6 @@ for _ in range(10):
         
         w = w + eta * e * x
         b = b + eta * e
-        
+
+print("Final weights : ", w)
+print("Final bias : ", b)
