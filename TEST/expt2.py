@@ -6,13 +6,12 @@ def sigmoid(z):
 def sigmoid_derivative(y):
     return y * (1 - y)
 
-
 X = np.array([[0,0], [0,1], [1,0], [1,1]])
-T = np.array([0,0,0,1])
+T = np.array([0, 0, 0, 1])
 
+eta = 0.1 
 w = np.random.rand(2)
 b = np.random.rand()
-eta = 0.3
 
 for _ in range(10):
     for i in range(len(X)):
@@ -25,7 +24,8 @@ for _ in range(10):
         e = (t - y)
         
         w = w + eta * e * sigmoid_derivative(y) * x
-        b = b + eta * e * sigmoid_derivative(y)
+        b = b + eta * e * sigmoid_derivative(y) 
         
-print("Final weight : ", w)
-print("Final bias : ", b)
+
+print("Final Weights:", w)
+print("Final Bias:", b)
